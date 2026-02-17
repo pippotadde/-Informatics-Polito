@@ -1,0 +1,12 @@
+Domande:
+A. Quale è una buona strategia per creare una soluzione ad un problema complesso?
+B. Come si può fare per capire se il programma che implementa la soluzione funziona
+correttamente?
+
+Risposte:
+A. 1. Analizzare bene ciò che richiede il probelma per scriversi in punti chiave.
+   2. Scomporre il problema complesso in sottoproblemi più gestibili
+   3. Fare un diagramma di flusso per analizzare i possibili casi.
+   4. Implementare il codice commentandolo per capirlo appieno.
+   5. Testarlo
+B. Testare tutti i possibili casi

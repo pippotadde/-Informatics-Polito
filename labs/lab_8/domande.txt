@@ -1,0 +1,22 @@
+Domande:
+A. Discutere somiglianze e differenze tra liste e tabelle.
+B. Descrivere l’uso degli indici in:
+	a. stringhe;
+	b. liste;
+	c. tabelle.
+C. Come si previene un out-of-range error?
+
+Risposte:
+A. 
+Somiglianze: Entrambe sono strutture dati che
+ 	consentono di organizzare e memorizzare dati in modo strutturato.
+Differenze: Le liste sono generalmente più flessibili e possono contenere elementi di diversi tipi, 
+	mentre le tabelle spesso implicano una struttura tabellare con righe e colonne predefinite.
+B Uso degli indici:
+	a. Stringa = l'indice va da 0 a quanti caratteri ci sono nella stringa
+	b. Liste = l'indice va da 0 a quanti caratteri ci sono nella lista, si una [indice] per trovare posizione elemento
+	c. Tabelle = ci sono 2 indici il primo l'indice va da 0 a quanti liste ci sono nella tabella, il secondo va da 0 agli elementi di ciascuna lista.
+			per trovare elemeto [indice 1][indice2] 
+C. limitando e controllando le liste
+Verificndo la lunghezza prima di accedere a un elemento in stringhe o liste.
+Assicurandosi che l'indice sia compreso tra 0 e lunghezza-1.

@@ -1,0 +1,26 @@
+Doamnde:
+A. In quale relazione sono il valore assegnato, la variabile e il tipo di dato?
+B. Fare un esempio di operazioni attuabili su variabili con valori assegnati corrispondenti a
+diversi tipi di dato.
+C. Consideriamo l’operatore “+”. Cosa succede se viene utilizzato tra...
+	a. Due variabili con valori di tipo int;
+	b. Una variabile con valore di tipo int e una con valore di tipo float;
+	c. Due variabili con valori di tipo str;
+	d. Una variabile con valore di tipo int e una con valore di tipo str.
+
+Risposte:
+A) Il valore è assegnato a una variabile rispettando un tipo di dato specifico.
+Il valore assegnato = istanza specifica da un tipo di dato
+la variabile = rappresenta un'area di memoria in cui il valore è memorizzato
+Il tipo di dato = definisce delle regole che il valore deve rispettare
+
+B) 
+variabili numerici: Operazioni matematiche(somma, sottrazione, divisione, moltiplicazione, confronto)
+variabili stringhe: trsto, lunghezza caratteri, unione.
+variabili booleane: True/false opearzioni logiche(and, or, not)
+
+C)
+a. somma di 2 numeri interi
+b. somma di un numero intero e un numero con la virgola
+c. concatenazione
+d. Errore, a meno che uno dei 2 non venga convertito.

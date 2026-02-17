@@ -1,0 +1,15 @@
+Domande:
+A. Quali sono le possibili forme di sintassi di un costrutto condizionale?
+B. Spiegare le similitudini e le differenze tra:
+    a. operatori condizionali e operatori booleani;
+    b. assegnazione e test di uguaglianza;
+    c. and, or, e not.
+C. Come si definiscono le istruzioni composte (compound statement)
+
+Rispsote:
+A. "if elif esle" "and or not" "== >= <="
+B. Spesso lavorano assieme per poter dare una logica al programma
+    a. permettono di prendere decisioni in base ad determinate circostanza "se". (if elif else)
+    b. permettono di testare uguaglianza fra valori, la "condizione"(es. 5>=3-> True, 4==2-> False)
+    c. permettono di combinare o invertire condizioni "e, oppure" (and or not)
+C. Sono un blocco di istruzioni, si verificano in base a una condizione.

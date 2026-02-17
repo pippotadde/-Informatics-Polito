@@ -1,0 +1,9 @@
+Doomade:
+A. Cos’è una lista?
+B. Quali sono le differenze tra un elemento di una lista, e il suo indice?
+C. Quale informazione serve su una lista per scorrerla senza incorrere in errori?
+
+Risposte:
+A. La lista è un conenitore ordinato di elementi.
+B. Elemento è un dato può essere una striga, un numero, una lista; invece l'indice indica la posizione, ordine degli elementi nela lista.
+C. Sapere la lunghezzza della lista, quanti elementi ci sono.

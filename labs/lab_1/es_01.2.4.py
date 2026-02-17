@@ -1,0 +1,18 @@
+print("=" * 73)  # Stampa una linea di trattini
+print("|" + " " * 71 + "|")
+print("|" + "PPPPPPPPPPPPPP" + " " * 20 + "  YYY                  YYY" + " " * 11 + "|")
+print("|" + "PPP            ppp" + " " * 20 + "YYY              YYY" + " " * 13 + "|")
+print("|" + "PPP               ppp" + " " * 20 + "YYY          YYY" + " " * 14 + "|")
+print("|" + "PPP                 ppp" + " " * 20 + "YYY       YYY" + " " * 15 + "|")
+print("|" + "PPP     pppp          ppp" + " " * 20 + "YYY   YYY" + " " * 17 + "|")
+print("|" + "PPP     p    p        ppp" + " " * 20 + "  YYYYY" + " " * 19 + "|")
+print("|" + "PPP     p   p        ppp" + " " * 20 + "    YYY" + " " * 20 + "|")
+print("|" + "PPP     ppp        ppp" + " " * 20 + "      YYY" + " " * 20 + "|")
+print("|" + "PPP             ppp" + " " * 20 + "         YYY" + " " * 20 + "|")
+print("|" + "PPP          ppp" + " " * 20 + "            YYY" + " " * 20 + "|")
+print("|" + "PPP         ppp" + " " * 20 + "             YYY" + " " * 20 + "|")
+print("|" + "PPP         ppp" + " " * 20 + "             YYY" + " " * 20 + "|")
+print("|" + "PPP         ppp" + " " * 20 + "             YYY" + " " * 20 + "|")
+print("|" + "PPPPPPPPPPPPPPP" + " " * 20 + "             YYY" + " " * 20 + "|")
+print("|" + " " * 71 + "|")
+print("=" * 73)  # Stampa una linea di trattini

@@ -1,0 +1,17 @@
+Domande:
+A. Cosa significa che l’utente di una funzione la può considerare come una “scatola nera”?
+B. Quale è la differenza, per una funzione, tra restituire un valore e generare un valore in
+output?
+C. Come si può fare in modo che una funzione sia riutilizzabile?
+D. Cos’è l’ambito di visibilità (scope) di una variabile?
+
+Rispsote:
+A. L'utente può utilizzare la funzione senza conoscere come essa effettua le operazioni interne, 
+   trattandola semplicemente come un'entità che accetta input e restituisce output.
+B. Differenza:
+	Restituire un valore = rendere disponibile il risultato al di fuori della funzione, 
+   	Generare un valore in output = visualizzarlo o elaborarlo direttamente all'interno 
+C. Fornendo parametri di varaibili di input che la adattano a contesti diversi  (evitando variabili globali).
+D. Dove varabile può essere utilizzata:
+	scope locale = che la variabile è accessibile solo all'interno di una funzione
+	scope globale = che la variabile è accessibile in tutto il codice

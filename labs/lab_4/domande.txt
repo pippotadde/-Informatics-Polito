@@ -1,0 +1,25 @@
+Domande:
+A. Discutere somiglianze e le differenze tra i due gruppi di enunciati seguenti:
+    a. if, elif, e else;
+    b. while e for.
+B. Cos’è un ciclo infinito?
+C. Cos’è una simulazione?
+
+Risposte:
+A.    
+    a. if, elif, e else sono utilizzati per il controllo condizionale nei programmi. 
+        if esegue un blocco di codice se una condizione è vera, 
+        elif gestisce condizioni alternative,
+        else rappresenta un fallback se nessuna delle condizioni precedenti è vera.
+
+    b. while e for sono cicli utilizzati per iterare e controllare il flusso di un programma. 
+        while crea cicli basati su condizioni e ripete un blocco di codice fintanto che la condizione è vera oppure non viene rotto il ciclo
+        for itera attraverso una sequenza (come liste o stringhe) e esegue un blocco di codice per ciascun elemento della sequenza.
+
+B. 	Un ciclo infinito è una struttura di controllo in un programma che continua a eseguire un blocco di istruzioni senza mai terminare.
+	Accade quando non c'è una condizione di uscita, ed è un errore del codice.
+
+C.	Una simulazione in Python consiste nella creazione di un modello computazionale di un sistema o processo del mondo reale,
+	Che viene utilizzato per studiare e testare supposizioni a fine di fare previsioni. 
+	
+            
